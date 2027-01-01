@@ -1,93 +1,96 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>El Tucumanazo</title>
-<meta name="description" content="Videojuego en primera persona basado en la novela de Esteban Castromán. Cinco pantallas a cabezazos. Se juega gratis, en la compu o en el celular.">
+<meta name="description" content="Un videojuego en primera persona basado en la novela de Esteban Castromán. Se juega gratis, en la computadora o en el celular.">
 <link rel="canonical" href="https://strom.ar/eltucumanazo">
 <meta property="og:title" content="El Tucumanazo"><meta property="og:description" content="Un videojuego basado en la novela de Esteban Castromán."><meta property="og:type" content="website"><meta property="og:url" content="https://strom.ar/eltucumanazo"><meta property="og:image" content="https://ecastroman.github.io/el-tucumanazo/img/compartir.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--r:#ff1230;--a:#ffe11a;--c:#f4ead0;--az:#0000a8}
+:root{color-scheme:light;--n:#22283B;--a:#F6F000;--g:#565d72;--m:"Space Mono",ui-monospace,Consolas,monospace}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:#050308;color:var(--c);font:17px/1.55 "Courier Prime","Courier New",monospace;overflow-x:clip}
-body.fijo{overflow:hidden}
-img,video{display:block;max-width:100%;height:auto}a{color:inherit}p{margin:0}
-h2{margin:0;font:400 clamp(36px,5.4vw,68px)/1.05 Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;text-wrap:balance}
-button,.b{font:700 20px/1 "Courier Prime","Courier New",monospace;min-height:52px;padding:16px 26px;border:3px solid var(--a);background:var(--a);color:#0a0608;cursor:pointer;text-decoration:none;display:inline-block;border-radius:0}
-button:hover,.b:hover{background:#fff;border-color:#fff}.b.s{background:#050308b0;color:var(--c);border-color:var(--c)}.b.s:hover{background:var(--c);color:#0a0608}
-:focus-visible{outline:4px solid #35c8ff;outline-offset:3px}
-.w{width:min(1180px,100% - 40px);margin-inline:auto}
-/* portada */
-#hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;background:#000}
-#hero .f{max-width:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;image-rendering:pixelated;opacity:0}#hero .f.on{opacity:1}
-#hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,#000b 0,#0006 55%,#000c 100%)}
-#hero div{position:relative;z-index:1;padding:40px 16px;display:grid;justify-items:center;gap:26px}
-#hero h1{margin:0}#hero h1 img{width:min(880px,92vw);image-rendering:pixelated;filter:brightness(1.45) drop-shadow(0 6px 0 #000)}
-#hero p{max-width:32em;font-weight:700;text-shadow:0 2px 8px #000,0 0 3px #000}
-.ac{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.ficha{font-size:28px;padding:20px 32px;box-shadow:0 0 40px #ffc40066}
-/* tráiler */
-#trailer{padding-block:clamp(56px,8vw,112px);background:linear-gradient(#050308,#1a0508 60%,#050308)}
-#trailer .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(28px,6vw,90px);align-items:center}
-#trailer video{width:100%;aspect-ratio:9/16;background:#000;outline:3px solid #3a2416}
-blockquote{margin:0;font:400 clamp(30px,4.3vw,56px)/1.14 Anton,Impact,sans-serif;text-wrap:balance}
-#trailer cite{display:block;font-style:normal;margin-top:22px;color:#c9bda4}
+body{margin:0;background:#fff;color:var(--n);font:17px/1.65 Mulish,system-ui,sans-serif;overflow-x:clip}body.fijo{overflow:hidden}
+img,video{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:3px}p{margin:0 0 16px}
+h1,h2,h3,button,.b{font-family:var(--m);letter-spacing:-.04em}h2{margin:0 0 32px;font-size:clamp(30px,3.6vw,46px);line-height:1.1}h2{text-transform:uppercase}h2 mark{padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}h3{margin:0 0 8px;font-size:22px;line-height:1.2}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}.s{padding-block:clamp(56px,8vw,112px)}
+button,.b{font-weight:700;font-size:17px;line-height:1;min-height:48px;padding:15px 20px;border:0;background:var(--n);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:hover,.b:hover{background:var(--a);color:var(--n)}:focus-visible{outline:3px solid #2f6bff;outline-offset:3px}
+.coin{background:var(--a);color:var(--n);font-size:24px;padding:21px 32px;box-shadow:0 14px 30px #22283b2e}.coin:hover{background:var(--n);color:var(--a)}
+mark{background:var(--a);color:inherit;padding:2px 7px}
+/* portada: la sala blanca de STROM, con el libro y las pantallas */
+#hero{position:relative;overflow:hidden;background:#f3f4f7}#sala{position:absolute;inset:0;width:100%;height:100%}
+header{position:relative;padding-top:22px}header img{width:150px;mix-blend-mode:multiply}
+#hero .g{position:relative;display:grid;grid-template:"t d" auto "c d" 1fr/minmax(0,5fr) minmax(0,7fr);column-gap:clamp(24px,4vw,64px);padding-block:clamp(36px,6vw,84px) clamp(64px,8vw,110px)}
+.t{grid-area:t;align-self:end;padding-top:clamp(0px,5vw,70px)}h1{margin:18px 0 18px;font-size:clamp(40px,5vw,66px);line-height:1}.t p{font-size:20px;line-height:1.5;max-width:24em;margin-bottom:28px}.c{grid-area:c}.c small{display:block;margin-top:16px;font-size:15px;color:var(--g)}
+.d{grid-area:d;position:relative;aspect-ratio:700/560;align-self:center}
+.lap{position:absolute;left:13%;top:3%;width:84%}.lap .pan{background:#15171d;border-radius:14px 14px 0 0;padding:2.1% 2.1% 2.6%}.lap .v{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0000a8;border-radius:3px}
+.v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated;opacity:0}.v img.on{opacity:1}.v span{position:absolute;left:12%;top:44%;color:#fff;font:700 clamp(13px,1.7vw,23px)/1.2 var(--m);letter-spacing:0;white-space:nowrap}.v span::after{content:"_"}
+.lap .bas{height:clamp(10px,1.5vw,18px);margin-inline:-6%;background:linear-gradient(#d4d7df,#9da2b0);border-radius:2px 2px 12px 12px;box-shadow:0 24px 34px #22283b40}
+.lib{position:absolute;left:0;bottom:3%;width:33%;perspective:1200px;filter:drop-shadow(18px 22px 18px #22283b59)}.lib div{position:relative;transform-style:preserve-3d;transform:rotateY(24deg)}.lib img{width:100%;border-radius:0 2px 2px 0}.lib i{position:absolute;top:0;left:0;width:26px;height:100%;background:linear-gradient(90deg,#7e0d18,#b51a28);transform-origin:0 50%;transform:rotateY(90deg)}
+.cel{border:9px solid #15171d;border-radius:30px;background:#15171d;overflow:hidden;box-shadow:0 22px 36px #22283b4d}.d .cel video{width:100%;aspect-ratio:9/16}.d .cel{position:absolute;right:0;bottom:0;width:21%;border-width:clamp(4px,.55vw,7px);border-radius:clamp(13px,1.8vw,24px)}
+/* tráiler y novela */
+.tn{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:clamp(36px,8vw,120px);align-items:start}.tn .cel video{width:100%;aspect-ratio:9/16;background:#000}
+blockquote{margin:0 0 24px;font:700 clamp(19px,2vw,24px)/1.45 var(--m);letter-spacing:-.04em}.fi{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.no p{max-width:38em}.no .mini{float:right;width:150px;margin:6px 0 18px 28px;box-shadow:0 16px 28px #22283b40}
+/* el videojuego */
+#juego{background:var(--n);color:#fff}#juego .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px)}#juego h2{color:var(--a)}#juego blockquote{margin:0;align-self:center;font-size:clamp(22px,2.6vw,34px);line-height:1.35}#juego cite{display:block;margin-top:14px;font:400 15px/1.5 Mulish,sans-serif;letter-spacing:0;color:#c5cad8}
+/* prensa */
+#prensa ul{list-style:none;margin:0;padding:0}#prensa li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr) 7em;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:2px solid var(--n)}#prensa li:last-child{border-bottom:2px solid var(--n)}#prensa b{font:700 19px/1.3 var(--m);letter-spacing:-.04em}#prensa small{display:block;font-size:15px;color:var(--g)}#prensa p{margin:0}#prensa a{font-weight:700;justify-self:end}
 /* pantallas */
-#pantallas>h2{padding-bottom:36px}
-.p{--k:#ff2d78;position:relative;display:grid;align-items:end;min-height:min(56.25vw,780px);background:#000;overflow:hidden;border-top:8px solid var(--k)}
-.p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;image-rendering:pixelated}
-.p::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000e 0,#000a 38%,#0000 70%)}
-.p div{position:relative;z-index:1;padding-block:48px}.p h3{margin:0 0 14px;max-width:12em;font:400 clamp(34px,5vw,64px)/1.05 Anton,Impact,sans-serif;color:#fff;text-shadow:0 0 .12em #fff8,0 0 .5em var(--k)}
-.p h3 span{display:block;font-size:clamp(76px,11vw,150px);line-height:.95;color:var(--k);text-shadow:none}
-.p p{max-width:27em;color:#fff}.p p:last-child{display:inline-block;margin-top:14px;padding:6px 14px;background:#a80014;font-weight:700}
+#pantallas{background:#eceef3}.ps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:52px 32px}.p{grid-column:span 2}.p:nth-child(-n+2){grid-column:span 3}
+.mon{background:#15171d;border-radius:12px;padding:12px 12px 20px;box-shadow:0 18px 30px #22283b33}.mon img{width:100%;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated;border-radius:3px}.pie{width:30%;height:26px;margin:0 auto 24px;background:linear-gradient(#8f95a5,#c6cad4);clip-path:polygon(24% 0,76% 0,82% 72%,100% 72%,100% 100%,0 100%,0 72%,18% 72%)}.p p{margin:0}.p h3 mark{margin-right:8px}
 /* controles */
-#jugar{padding-block:clamp(56px,8vw,112px)}#jugar .g{display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(28px,6vw,90px);margin-top:36px}
-#jugar h3{margin:0 0 6px;color:var(--a);font-size:22px}dl{margin:0;display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr)}dt,dd{margin:0;padding:11px 0;border-top:2px solid #3a2a30}dt{font-weight:700;color:#fff}
-#jugar .av{margin-top:30px;color:#c9bda4;max-width:44em}
-/* libro */
-#libro{background:#9c0f1b;color:#fff;padding-block:clamp(56px,8vw,112px)}#libro .w{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
-#libro img{width:100%;box-shadow:10px 9px 0 #d9d0bd,24px 26px 0 #0005}#libro p{margin:20px 0 28px;font-size:19px;max-width:30em}#libro .ac{justify-content:flex-start}
-#libro .b{background:#fff;border-color:#fff;color:#7a0a14}#libro .b:hover{background:#0a0608;border-color:#0a0608;color:#fff}
-/* cierre */
-#fin{background:var(--az);color:#fff;padding:clamp(80px,13vw,170px) 20px;text-align:center;display:grid;gap:40px;justify-items:center}#fin p{font-size:clamp(20px,3.2vw,38px);font-weight:700}
-.cu::after{content:"";display:inline-block;width:.6em;height:.14em;margin-left:.1em;background:currentColor;animation:t 1s steps(1) infinite}@keyframes t{50%{opacity:0}}
-footer{background:#fff;color:#16161a;padding:34px 20px;text-align:center;display:grid;gap:8px;justify-items:center}footer img{width:210px}
-/* arranque y juego */
-#error{position:fixed;inset:0;z-index:20;background:var(--az);color:#fff;display:none;place-items:center;font-size:clamp(17px,3.4vw,40px);font-weight:700;border:0;width:100%;cursor:default}#error.on{display:grid}#error span{display:block;width:24ch;text-align:left;white-space:nowrap}
-#consola{position:fixed;inset:0;z-index:10;background:#000;display:none;grid-template-rows:auto minmax(0,1fr)}#consola.on{display:grid}#consola iframe{width:100%;height:100%;border:0;display:block}
-#consola button{justify-self:start;min-height:44px;padding:10px 16px;font-size:16px;background:#050308;color:var(--c);border:0}#consola button:hover{background:#a80014;color:#fff}
-@media(max-width:760px){#trailer .w,#jugar .g,#libro .w{grid-template-columns:minmax(0,1fr)}#trailer video{max-width:340px;margin-inline:auto}#libro img{max-width:270px;margin-bottom:22px}
-.p{min-height:0;align-items:start}.p img{position:static;height:auto;aspect-ratio:16/10}.p::after{display:none}.p div{padding-block:20px 44px}dl{grid-template-columns:minmax(0,9.5em) minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){.cu::after{animation:none}html{scroll-behavior:auto}}
+.co{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,90px)}dl{margin:0;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr)}dt,dd{margin:0;padding:10px 0;border-top:1px solid #c9cdd8}dt{font-weight:700}
+.fin{margin-top:52px;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}.fin p{margin:0;max-width:34em;color:var(--g)}
+/* conseguir el libro */
+#libro{background:#eceef3}.li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.li>img{box-shadow:0 18px 30px #22283b40}.li small{display:block;font-size:15px;line-height:1.5;color:var(--g)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0}label{font-weight:700;font-size:15px}input{display:block;width:100%;min-height:48px;margin-top:5px;padding:10px 12px;border:2px solid var(--n);border-radius:0;background:#fff;color:var(--n);font:400 17px Mulish,sans-serif}form button{align-self:end;justify-content:center;white-space:nowrap}
+footer{border-top:1px solid #d9dce4;padding:34px 0 44px}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}footer img{width:170px}footer p{margin:0;font-size:15px;color:var(--g)}
+#consola{position:fixed;inset:0;z-index:10;background:#000;display:none;grid-template-rows:auto minmax(0,1fr)}#consola.on{display:grid}#consola iframe{width:100%;height:100%;border:0;display:block}#consola button{justify-self:start;min-height:44px;font-size:16px;background:#000}#consola button:hover{background:var(--a)}
+@media(max-width:820px){#hero .g{grid-template:"t" auto "d" auto "c" auto/minmax(0,1fr);justify-items:center;text-align:center;padding-top:26px}.t p{margin-inline:auto}.d{width:min(100%,560px);margin-bottom:34px}header{text-align:center}header img{margin-inline:auto}
+.li{grid-template-columns:minmax(0,1fr)}.li>img{width:170px}.tn,#juego .w,.co{grid-template-columns:minmax(0,1fr)}.tr .cel{max-width:310px;margin-inline:auto}.tr h2{text-align:center}.p,.p:nth-child(-n+2){grid-column:1/-1}#prensa li{grid-template-columns:minmax(0,1fr)}#prensa a{justify-self:start}.no .mini{width:112px;margin-left:18px}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<button id="error" aria-label="Saltear la presentación"><span class="cu" id="tipea"></span></button>
-<section id="hero"><img class="f on" src="img/3.webp" alt=""><img class="f" src="img/1.webp" alt=""><img class="f" src="img/2.webp" alt=""><img class="f" src="img/5.webp" alt=""><img class="f" src="img/4.webp" alt="">
-<div><h1><img src="img/logo.png" width="240" height="66" alt="El Tucumanazo"></h1>
-<p>Un videojuego basado en la novela de Esteban Castromán (Editorial Clase Turista, 2012)</p>
-<span class="ac"><button class="ficha" data-juega>INSERT COIN</button></span>
-<span class="ac"><a class="b s" href="#trailer">Ver el tráiler</a></span></div></section>
+<section id="hero"><svg id="sala" viewBox="0 0 1200 760" preserveAspectRatio="none" aria-hidden="true"><path fill="#f8f9fb" d="M0 0h1200L960 110H240z"/><path fill="#fff" d="M240 110h720v440H240z"/><path fill="#eaecf1" d="M0 0l240 110v440L0 760z"/><path fill="#e4e7ed" d="M1200 0L960 110v440l240 210z"/><path fill="#dfe2e9" d="M0 760l240-210h720l240 210z"/><path fill="#fff" d="M400 24h400l-34 46H434z"/></svg>
+<header class="w"><a href="https://strom.ar" target="_top"><img src="img/strom.png" width="765" height="192" alt="STROM.ar"></a></header>
+<div class="w g"><div class="t"><mark>La vida es un videogame</mark><h1>El Tucumanazo</h1><p>Un videojuego basado en la novela de Esteban Castromán.</p></div>
+<div class="d"><div class="lap"><div class="pan"><div class="v" id="demo"><span id="tipea">La vida es un videogame</span><img src="img/1.webp" alt=""><img src="img/3.webp" alt=""><img src="img/2.webp" alt=""><img src="img/4.webp" alt=""><img src="img/5.webp" alt=""></div></div><div class="bas"></div></div>
+<div class="lib"><div><i></i><img src="img/tapa.webp" width="771" height="1140" alt="Tapa de la novela El Tucumanazo"></div></div>
+<div class="cel"><video id="loop" muted loop playsinline preload="auto" poster="img/celu.webp" src="img/cuenta.mp4" aria-label="La cuenta regresiva del juego en un celular"></video></div></div>
+<div class="c"><button class="coin" data-juega>INSERT COIN</button><small>Jugalo gratis, en la computadora o en el celular</small></div></div></section>
 <main>
-<section id="trailer"><div class="w"><blockquote>«Una síntesis de lo que experimentará el jugador cuando se anime a poner una nueva ficha.»<cite style="font:17px/1.5 'Courier Prime','Courier New',monospace">El Tucumanazo, la novela</cite></blockquote>
-<video controls playsinline preload="none" poster="img/trailer.webp" src="trailer.mp4" aria-label="Tráiler de El Tucumanazo"></video></div></section>
-<section id="pantallas"><h2 class="w">Cinco pantallas</h2><article class="p" style="--k:#ff2d78"><img src="img/1.webp" alt="Pantalla 1: Niceto" style="object-position:50% 25%" loading="lazy"><div class="w"><h3><span>1</span>Niceto</h3><p>Viernes. Fiesta Compass.</p><p>La banda ya tocó. Las cervezas siguen.</p><p>Viniste con amigos, pero sos visitante.</p><p>Decidís ir a orinar.</p></div></article><article class="p" style="--k:#ffb02e"><img src="img/2.webp" alt="Pantalla 2: Bar de L.A." style="object-position:50% 15%" loading="lazy"><div class="w"><h3><span>2</span>Bar de L.A.</h3><p>Fin del viaje en la exótica Latinoamérica.</p><p>Una rubia californiana te llevó de souvenir.</p><p>Un bar en las afueras de Los Ángeles. Su roommate te invita una cerveza.</p><p>No te gusta pelear.</p></div></article><article class="p" style="--k:#ff4a22"><img src="img/3.webp" alt="Pantalla 3: The Fuckin' Fighting Fortress" style="object-position:50% 5%" loading="lazy"><div class="w"><h3><span>3</span>The Fuckin' Fighting Fortress</h3><p>El roommate te consiguió una pelea.</p><p>Nancy te apunta con dos dedos.</p><p>«You mothafucka´ gonna fight for money, understand me?»</p></div></article><article class="p" style="--k:#35c8ff"><img src="img/4.webp" alt="Pantalla 4: El camión" style="object-position:50% 40%" loading="lazy"><div class="w"><h3><span>4</span>El camión</h3><p>«Hasta acá llegamos juntos», dice Nancy. El auto se va.</p><p>Hacés dedo al costado de la ruta.</p><p>Te levanta un camión de cereales.</p></div></article><article class="p" style="--k:#39ff88"><img src="img/5.webp" alt="Pantalla 5: Bar de ruta" style="object-position:50% 10%" loading="lazy"><div class="w"><h3><span>5</span>Bar de ruta</h3><p>Un bar al costado de la ruta. Alquilaste una pieza arriba para dormir unas horas.</p><p>Dejaste el camión de Steven estacionado en la puerta.</p><p>Abajo, todos son amigos de Steven.</p></div></article></section>
-<section id="jugar"><div class="w"><h2>Cómo jugar</h2><div class="g">
-<div><h3>En la compu</h3><dl><dt>W A S D</dt><dd>Caminar. También con la rueda del mouse</dd><dt>Mouse · ← →</dt><dd>Mirar</dd><dt>Clic · Espacio</dt><dd>Cabezazo</dd><dt>Mantener</dt><dd>Cargar. Al soltar, ¡tucumanazo!</dd><dt>Q</dt><dd>Media vuelta</dd></dl></div>
+<section class="s"><div class="w tn"><div class="tr" id="trailer"><h2>VER TRÁILER</h2><div class="cel"><video controls playsinline preload="none" poster="img/trailer.webp" src="trailer.mp4" aria-label="Tráiler de El Tucumanazo"></video></div></div>
+<div class="no"><h2><mark>La novela</mark></h2><img class="mini" src="img/tapa.webp" width="771" height="1140" alt="" loading="lazy">
+<blockquote>Un viaje iniciático infectado por la lógica del videogame donde un joven tucumano descubre que tiene la capacidad de asesinar pegando cabezazos. Perseguido por la ley, su habilidad maquinal lo eyecta desde Buenos Aires hasta las rutas de la Norteamérica Profunda, donde se topará con distintas situaciones de las que deberá salir indemne a cualquier precio.</blockquote>
+<p><b>Editorial Clase Turista</b> publicó <i>El Tucumanazo</i> en julio de 2012. Fue uno de los títulos que abrieron <b>Saqueos en Greiscol</b>, su colección de novelas pulp, junto a los de Jorge Chiesa, Gerardo Salinas y Hernán Vanoli. El nombre de la colección mixturaba una referencia a Grayskull, el castillo de He-Man, y a los saqueos durante la crisis de 2001 que atravesó Argentina.</p>
+<div class="fi"><a class="b" href="#libro">Conseguir el libro</a></div></div></div></section>
+<section class="s" id="juego"><div class="w"><div><h2>El videojuego</h2>
+<p>Jugás en primera persona y tu única arma es la cabeza. Con un toque das un cabezazo. Si mantenés, cargás, y al soltar sale el tucumanazo.</p>
+<p>Son cinco pantallas y en cada una se juega distinto: hay pasillos, una trifulca, una jaula de pelea y una ruta de noche con el volante en las manos.</p>
+<p>La novela ya funcionaba como un videojuego. Empieza con «Insert Coin», avanza por niveles, entra en una cuenta regresiva y vuelve a pedir una ficha. Quince años después, esas escenas se pueden jugar, con muchas de sus frases en pantalla.</p></div>
+<blockquote>«Una síntesis de lo que experimentará el jugador cuando se anime a poner una nueva ficha.»<cite>De la cuenta regresiva final</cite></blockquote></div></section>
+<section class="s" id="prensa"><div class="w"><h2><mark>Prensa</mark></h2><ul><li><div><b>Página/12</b><small>Suplemento NO, 27 de septiembre de 2012</small></div><p>«Libros que arden», sobre el lanzamiento de Saqueos en Greiscol.</p><a href="https://www.pagina12.com.ar/diario/suplementos/no/12-6110-2012-09-27.html" target="_blank" rel="noopener">Leer la nota</a></li><li><div><b>Infobae</b><small>Nicolás Mavrakis, 8 de noviembre de 2012</small></div><p>«Una valiosa pregunta estética». Reseña de la novela y palabras del autor en #BorgesDelFuturo.</p><a href="https://blogs.infobae.com/borges-del-futuro/2012/11/08/el-tucumanazo/" target="_blank" rel="noopener">Leer la nota</a></li><li><div><b>Perfil</b><small>Mariano Vespa, septiembre de 2012</small></div><p>«Fichas le sobran.» Reseña en la edición impresa.</p></li><li><div><b>interZona</b><small>Agenda de la Ciudad de Buenos Aires</small></div><p>«Pulp ficción», un recorrido por el pulp argentino que la cuenta entre los hits de la colección.</p><a href="https://interzonaeditora.com/noticias/pulp-ficcion-543" target="_blank" rel="noopener">Leer la nota</a></li><li><div><b>Universidad Nacional de La Plata</b><small>Gianna Schmitter, tesis doctoral, 2019</small></div><p>El apartado «Como un videojuego» lee la novela como una partida (páginas 424 a 429).</p><a href="https://www.memoria.fahce.unlp.edu.ar/tesis/te.1809/te.1809.pdf" target="_blank" rel="noopener">Leer la tesis</a></li></ul></div></section>
+<section class="s" id="pantallas"><div class="w"><h2><mark>Cinco pantallas</mark></h2><div class="ps"><article class="p"><div class="mon"><img src="img/1.webp" width="1152" height="648" alt="" loading="lazy"></div><div class="pie"></div><h3><mark>1</mark>Niceto</h3><p>Viernes a la noche, fiesta Compass. Salís a buscar el baño y un tipo de chomba cree que encaraste a su novia. Ahí descubrís lo que puede hacer tu cabeza.</p></article><article class="p"><div class="mon"><img src="img/2.webp" width="1152" height="648" alt="" loading="lazy"></div><div class="pie"></div><h3><mark>2</mark>Bar de L.A.</h3><p>Una rubia californiana te llevó de souvenir. En un bar de las afueras de Los Ángeles, rodeado de barbudos con lentes negros, una cerveza termina en trifulca.</p></article><article class="p"><div class="mon"><img src="img/3.webp" width="1152" height="648" alt="" loading="lazy"></div><div class="pie"></div><h3><mark>3</mark>The Fuckin' Fighting Fortress</h3><p>El roommate te consiguió una pelea clandestina, por plata. Del otro lado de la jaula te espera The Boogeyman.</p></article><article class="p"><div class="mon"><img src="img/4.webp" width="1152" height="648" alt="" loading="lazy"></div><div class="pie"></div><h3><mark>4</mark>El camión</h3><p>Hacés dedo y te levanta Steven, con una carga de cereales. Te convida un trago y baja el seguro de la puerta.</p></article><article class="p"><div class="mon"><img src="img/5.webp" width="1152" height="648" alt="" loading="lazy"></div><div class="pie"></div><h3><mark>5</mark>Bar de ruta</h3><p>Alquilaste una pieza para dormir unas horas. El camión de Steven quedó en la puerta y abajo todos son amigos de Steven.</p></article></div></div></section>
+<section class="s"><div class="w"><h2><mark>Cómo jugar</mark></h2><div class="co"><div><h3>En la computadora</h3><dl><dt>W A S D</dt><dd>Caminar. También con la rueda del mouse</dd><dt>Mouse · ← →</dt><dd>Mirar</dd><dt>Clic · Espacio</dt><dd>Cabezazo</dd><dt>Mantener</dt><dd>Cargar. Al soltar, ¡tucumanazo!</dd><dt>Q</dt><dd>Media vuelta</dd></dl></div>
 <div><h3>En el celular</h3><dl><dt>Pulgar izquierdo</dt><dd>Caminar</dd><dt>Pulgar derecho</dt><dd>Deslizar para mirar</dd><dt>Cabezazo</dt><dd>Tocar para pegar</dd><dt>Mantener</dt><dd>Cargar. Al soltar, ¡tucumanazo!</dd><dt>Media vuelta</dt><dd>Girar de golpe</dd></dl></div></div>
-<p class="av">Hay sangre, piñas y malas palabras. En la compu, con la tecla G la sangre se convierte en papelitos.</p></div></section>
-<section id="libro"><div class="w"><img src="img/tapa.webp" width="771" height="1140" alt="Tapa de la novela El Tucumanazo, de Esteban Castromán" loading="lazy">
-<div><h2>La novela</h2><p>El Tucumanazo, de Esteban Castromán. Editorial Clase Turista, 2012. Se consigue en ebook y audiolibro.</p>
-<span class="ac"><a class="b" href="https://ar.bajalibros.com/library/publication/el-tucumanazo-1748835457" target="_blank" rel="noopener">Bajalibros</a><a class="b" href="https://www.storytel.com/ar/books/el-tucumanazo-259656" target="_blank" rel="noopener">Storytel</a><a class="b" href="https://play.google.com/store/audiobooks/details/El_tucumanazo?id=AQAAAED8vH38kM&amp;hl=es_419" target="_blank" rel="noopener">Google Play</a></span></div></div></section>
-<section id="fin"><p class="cu">La vida es un videogame</p><button class="ficha" data-juega>INSERT COIN</button></section>
+<div class="fin"><button class="coin" data-juega>INSERT COIN</button><p>Tiene sangre pixelada y malas palabras. En la computadora, con la tecla G la sangre se convierte en papelitos.</p></div></div></section>
+<section class="s" id="libro"><div class="w"><h2><mark>Conseguí el libro</mark></h2><div class="li"><img src="img/tapa.webp" width="771" height="1140" alt="Tapa de la novela El Tucumanazo" loading="lazy">
+<div><h3>En papel</h3><p>Quedan algunos ejemplares de la edición de 2012.</p>
+<form id="pedido" data-whatsapp="5491157636103"><label>Tu nombre<input name="nombre" autocomplete="name" required maxlength="80"></label><label>Ciudad o barrio<input name="lugar" autocomplete="address-level2" required maxlength="80"></label><label>Ejemplares<input name="cantidad" type="number" min="1" max="10" value="1" required inputmode="numeric"></label><button>Pedir por WhatsApp</button></form></div>
+<div><h3>En audiolibro</h3><p>Lo lee Javier Carbone y dura 58 minutos.</p><div class="fi"><a class="b" href="https://ar.bajalibros.com/library/publication/el-tucumanazo-1748835457" target="_blank" rel="noopener">Bajalibros</a><a class="b" href="https://www.storytel.com/ar/books/el-tucumanazo-259656" target="_blank" rel="noopener">Storytel</a><a class="b" href="https://play.google.com/store/audiobooks/details/El_tucumanazo?id=AQAAAED8vH38kM&amp;hl=es_419" target="_blank" rel="noopener">Google Play</a></div></div></div></div></section>
 </main>
-<footer><a href="https://strom.ar" target="_top"><img src="img/strom.png" width="765" height="192" alt="STROM.ar"></a></footer>
+<footer><div class="w"><a href="https://strom.ar" target="_top"><img src="img/strom.png" width="765" height="192" alt="STROM.ar"></a><p>LA VIDA ES UN VIDEOGAME // STROM.ar // 2027</p></div></footer>
 <div id="consola" role="dialog" aria-modal="true" aria-label="El juego"><button id="vuelve">← Volver a la página</button></div>
 <script>{
 const $=i=>document.getElementById(i),quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
-// la pantalla azul: una vez por visita, y se saltea tocando
-let visto=quieto;try{visto=visto||sessionStorage.getItem('tucu')==='1'}catch(e){}
-if(!visto&&!location.hash){const e=$('error'),x='La vida es un videogame';let n=0;e.classList.add('on');const fuera=()=>{e.classList.remove('on');clearInterval(r);try{sessionStorage.setItem('tucu','1')}catch(e){}},r=setInterval(()=>{n++;$('tipea').textContent=x.slice(0,Math.max(0,n-7));if(n>46)fuera()},75);e.onclick=fuera;addEventListener('keydown',fuera,{once:true})}
-// la portada se demuestra sola, como un arcade esperando la ficha
-const F=[...document.querySelectorAll('#hero .f')];let k=0;if(!quieto)setInterval(()=>{if(document.hidden||$('consola').classList.contains('on'))return;F[k].classList.remove('on');k=(k+1)%F.length;F[k].classList.add('on')},2600);
-let origen;const abre=e=>{origen=e.currentTarget;document.querySelector('video').pause();const f=document.createElement('iframe');f.src='juego.html';f.title='El Tucumanazo';f.allow='fullscreen; autoplay';f.onload=()=>f.contentWindow.focus();$('consola').append(f);$('consola').classList.add('on');document.body.classList.add('fijo')};
-const cierra=()=>{$('consola').querySelector('iframe')?.remove();$('consola').classList.remove('on');document.body.classList.remove('fijo');origen?.focus()};
+// la compu de la portada: se tipea la frase y pasan las cinco pantallas
+const F=[...document.querySelectorAll('#demo img')],X=$('tipea').textContent;let p=0;
+const muestra=k=>F.forEach((f,i)=>f.classList.toggle('on',i===k));
+if(quieto)muestra(0);else setInterval(()=>{if(document.hidden||$('consola').classList.contains('on'))return;p=(p+1)%190;if(p<50){muestra(-1);$('tipea').textContent=X.slice(0,Math.max(0,p-4))}else if((p-50)%28===0)muestra((p-50)/28)},80);
+const anda=()=>{if(!quieto)$('loop').play().catch(()=>{})};anda();
+let origen;const abre=e=>{origen=e.currentTarget;document.querySelectorAll('video').forEach(v=>v.pause());const f=document.createElement('iframe');f.src='juego.html';f.title='El Tucumanazo';f.allow='fullscreen; autoplay';f.onload=()=>f.contentWindow.focus();$('consola').append(f);$('consola').classList.add('on');document.body.classList.add('fijo')};
+const cierra=()=>{$('consola').querySelector('iframe')?.remove();$('consola').classList.remove('on');document.body.classList.remove('fijo');origen?.focus();anda()};
 document.querySelectorAll('[data-juega]').forEach(b=>b.onclick=abre);$('vuelve').onclick=cierra;
+// el pedido no se guarda en ningún lado: se escribe el mensaje y se abre WhatsApp
+$('pedido').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),n=+d.get('cantidad');window.open('https://wa.me/'+e.target.dataset.whatsapp+'?text='+encodeURIComponent(`¡Hola! Soy ${d.get('nombre').trim()}, de ${d.get('lugar').trim()}. Quiero ${n} ${n===1?'ejemplar':'ejemplares'} de El Tucumanazo.`),'_blank','noopener')};
 }</script></body></html>
